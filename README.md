@@ -7,6 +7,10 @@ Site: https://djalmirribeiro.github.io/alumicalc-2027/
 ## Conteúdo
 
 - Vídeo local de demonstração dos cálculos, com controles e carregamento de metadados.
+- Ordem de Serviço com etapas, progresso, responsáveis, resumo para WhatsApp e foto da OS assinada.
+- Cadastro de Funcionários, variações automáticas e compartilhamento de serviços em JSON.
+- Atualização de códigos relacionados, detalhamento das chapas e expressões completas de medidas.
+- Melhorias na pesquisa financeira e no intercâmbio de cadastros com Excel.
 - Capturas das novidades com ampliação em janela acessível pelo teclado (Escape para fechar).
 - Botões de atualização para o mesmo WhatsApp da apresentação de 2026, com mensagem referente a 2027.
 - Layout responsivo, sem dependências externas, rastreadores ou etapa de compilação.
@@ -26,3 +30,5 @@ git push origin main
 ```
 
 As imagens e o vídeo fornecidos estão em `assets/`. A descrição das novidades foi baseada em `funcionalidades.jpeg`, sem publicar a anotação manuscrita.
+
+A atualização de divulgação foi baseada no comparativo dos projetos 2026 e 2027 e nas capturas fornecidas pelo proprietário. Relatórios locais não são versionados ou publicados.
